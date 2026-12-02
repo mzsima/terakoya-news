@@ -149,11 +149,30 @@ body {
 }
 
 /* 1. 表のニュース */
+.card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
 .card-category {
   font-size: 12px;
   font-weight: 700;
   color: var(--text-muted);
-  margin-bottom: 6px;
+}
+
+.card-source {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-muted);
+  background: var(--perspective-bg);
+  border: 1px solid var(--border-subtle);
+  padding: 1px 7px;
+  border-radius: 9999px;
+  white-space: nowrap;
 }
 
 .surface-headline {
@@ -276,4 +295,48 @@ body {
   padding: 24px 16px;
   color: var(--text-muted);
   font-size: 12px;
+}
+
+/* Dark mode (OS setting auto-follow, zero tap) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f1115;
+    --bg-card: #181c23;
+    --text-main: #f3f4f6;
+    --text-body: #d1d5db;
+    --text-muted: #9ca3af;
+    --border-subtle: #2a303c;
+    --tsukkomi-bg: #261f12;
+    --tsukkomi-accent: #f59e0b;
+    --perspective-bg: #202530;
+    --doya-bg: #112230;
+    --doya-accent: #38bdf8;
+  }
+
+  .app-header {
+    background: rgba(24, 28, 35, 0.92);
+  }
+
+  .exp-badge {
+    color: #d1d5db;
+    background: #232834;
+    border-color: #374151;
+  }
+
+  .edition-divider::before {
+    background: #2f3644;
+  }
+
+  .edition-divider-pill {
+    background: #232834;
+    color: #d1d5db;
+  }
+
+  .tsukkomi-text {
+    color: #fde68a;
+  }
+
+  .takeaway-phrase {
+    color: #bae6fd;
+  }
 }

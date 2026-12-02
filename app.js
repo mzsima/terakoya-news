@@ -112,9 +112,16 @@ function createArticleCard(article) {
     .map((p) => `<li>${escapeHtml(p)}</li>`)
     .join("");
 
+  const sourceBadge = article.source
+    ? `<span class="card-source">${escapeHtml(article.source)}</span>`
+    : "";
+
   card.innerHTML = `
     <section class="section-surface">
-      <div class="card-category">${escapeHtml(article.categoryIcon || "")} ${escapeHtml(article.category || "")}</div>
+      <div class="card-meta">
+        <div class="card-category">${escapeHtml(article.categoryIcon || "")} ${escapeHtml(article.category || "")}</div>
+        ${sourceBadge}
+      </div>
       <h2 class="surface-headline">${escapeHtml(surface.headline || "")}</h2>
       <ul class="surface-summary">
         ${summaryItems}

@@ -10,6 +10,7 @@
           "id": "mof-corporate-stats-q3-12percent-split-dec1-layering-trick",
           "category": "数字・論理トリック",
           "categoryIcon": "🧩",
+          "source": "12/1 財務省",
           "surfaceNews": {
             "headline": "財務省の法人企業統計で「企業の利益が前年比＋12.0％増の30兆円超！」（12月1日発表）。でも中身を割ると『製造業＋46％ vs 非製造業−7.5％』で真っ二つ！合計数字に隠れた【ひとまとめ（二極化隠し）のトリック】とは？",
             "summary": [
@@ -44,8 +45,9 @@
         },
         {
           "id": "meti-antidumping-tariff-extension-dec1-both-sides-structure",
-          "category": "貿易・経済のルール",
+          "category": "経済・お金のルール",
           "categoryIcon": "🚢",
+          "source": "12/1 経産省・財務省",
           "surfaceNews": {
             "headline": "政府が海外からの極端な安値輸入品に対する「不当廉売関税（アンチダンピング課税）」の継続・延長を決定（12月1日発表）！『安い品物が買えるのにどうしてわざわざ税金で高くするの？』の【両面構造】とは？",
             "summary": [
@@ -82,6 +84,7 @@
           "id": "donbei-50th-east-west-dashi-dec1-regional-taste-iki-yabo-cq",
           "category": "日常・美意識（CQ：粋と野暮）",
           "categoryIcon": "🍜",
+          "source": "12/1 日清食品・外務省関連報道",
           "surfaceNews": {
             "headline": "発売50周年「日清のどん兵衛」記念企画や中国のビザ免除延長が発表（12月1日報道）！関東の濃い口だし vs 関西の薄口だし、世界の食文化の違いに出会ったときの【『粋（いき）』と『野暮（やぼ）』】とは？",
             "summary": [
@@ -119,6 +122,7 @@
           "id": "aist-ynu-ai-ceramics-strength-dec1-japanese-pottery-science",
           "category": "科学×地域文化",
           "categoryIcon": "🏺",
+          "source": "12/1 産総研・横浜国立大・中京大",
           "surfaceNews": {
             "headline": "産総研・横浜国立大・中京大などが「AIでセラミックスの3次元微細構造を再構築し『割れにくさ（強度）』を予測する新技術」を開発（12月1日発表）！最先端ファインセラミックスと日本の伝統『焼き物（陶磁器）』の【炎と音の超科学】とは？",
             "summary": [
